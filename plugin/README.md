@@ -60,7 +60,7 @@ The files stay on your computer until you delete them, and Git ignores them. As 
 ## Troubleshooting
 
 - **Claude asks for permission to write the lock file:** allow edits in `.lock-in/`.
-- **Claude drifts in a very long session:** run `/lock-in` again with the same goal.
+- **Claude drifts in a very long session:** type `/lock-in`. It continues the active lock from the file, and the parked list stays.
 - **A forked session has no lock:** it has a new id, so run `/lock-in` again there.
 - **Windows** is not tested yet.
 

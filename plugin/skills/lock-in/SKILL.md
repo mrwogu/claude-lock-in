@@ -15,7 +15,7 @@ Request: $ARGUMENTS
 - A goal: start at **Lock**. If a lock is already active, confirm the switch in one line first.
 - `done`: go to **Unlock**.
 - `off`: go to **Unlock**, skip the proof, and say the goal was dropped.
-- Empty: take the goal from the conversation. If there is none, list parked lines from earlier files in `${CLAUDE_PROJECT_DIR}/.lock-in/` and ask which one to lock.
+- Empty: if the lock file of this session starts with `# Lock:`, read it and continue with that goal. Otherwise take the goal from the conversation. If there is none, list parked lines from earlier files in `${CLAUDE_PROJECT_DIR}/.lock-in/` and ask which one to lock.
 
 ## Lock
 
@@ -31,6 +31,8 @@ Not doing: <the nearest tempting detours>
 
 ## Parked
 ```
+
+If the file already exists, read it first and keep the lines under `## Parked`, except one that becomes the goal.
 
 If `.lock-in/.gitignore` is missing, create it with the single line `*`.
 

@@ -55,12 +55,12 @@ It answers in the language you write in.
 
 ## Commands
 
-| Command           | What it does                                                        |
-| ----------------- | ------------------------------------------------------------------- |
-| `/lock-in <goal>` | Lock the session onto a goal                                        |
-| `/lock-in`        | Take the goal from the conversation, or pick an earlier parked item |
-| `/lock-in done`   | Run the proof, close the lock and show the parked list              |
-| `/lock-in off`    | Drop the goal and show the parked list                              |
+| Command           | What it does                                                     |
+| ----------------- | ---------------------------------------------------------------- |
+| `/lock-in <goal>` | Lock the session onto a goal                                     |
+| `/lock-in`        | Continue the active lock, or take the goal from the conversation |
+| `/lock-in done`   | Run the proof, close the lock and show the parked list           |
+| `/lock-in off`    | Drop the goal and show the parked list                           |
 
 Claude closes the lock by itself when the proof passes. If another command uses the same name, type `/lock-in:lock-in`.
 
@@ -101,7 +101,7 @@ The skill is written in [PromptScript](https://github.com/mrwogu/promptscript): 
 
 - **`/goal` or `/lock-in`?** Built-in [`/goal`](https://code.claude.com/docs/en/goal) keeps Claude working until a condition is met. `lock-in` keeps the work on topic.
 - **It is not a sandbox.** The rules are instructions to a model, and a model can make mistakes.
-- **Very long sessions** are not measured yet. If Claude drifts, run `/lock-in` again with the same goal.
+- **Very long sessions** are not measured yet. After `/compact` Claude Code can drop the rules of an older skill when you used many others. If Claude drifts, type `/lock-in` and it picks the lock up from the file.
 - **Forked sessions** get a new id, so run `/lock-in` again there.
 - **Tested** with Claude Code 2.1.351 on macOS. Windows is not tested.
 
