@@ -1,7 +1,6 @@
 @standards {
   code: [
-    "Keep the hook free of runtime dependencies",
-    "The hook must exit 0 and stay silent on any bad input",
+    "Keep the plugin to prompts and metadata, without hooks, scripts or dependencies",
     "Use English and plain hyphens in code, comments and docs"
   ]
 
@@ -11,10 +10,7 @@
     "Try every SKILL.md change in a real session before merging"
   ]
 
-  testing: [
-    "Add a focused test for every hook behavior change",
-    "Run npm run validate before every commit"
-  ]
+  testing: ["Run npm run validate before every commit"]
 
   git: {
     format: "Conventional Commits"

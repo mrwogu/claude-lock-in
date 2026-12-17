@@ -46,15 +46,14 @@ if (!/^---\n(#.*\n)?name: "lock-in"\n/.test(skill)) {
 }
 if (skill.length > 6000) problems.push("SKILL.md: longer than 6000 characters");
 
-const hooks = read("plugin/hooks/hooks.json");
-for (const [, path] of hooks.matchAll(/\$\{CLAUDE_PLUGIN_ROOT\}\/([^"]+)/g)) {
-  if (!existsSync(`plugin/${path}`))
-    problems.push(`hooks.json: missing ${path}`);
-}
-
-// Claude Code installs npm packages for every user when it finds a lockfile here.
-for (const name of ["package.json", "package-lock.json", "node_modules"]) {
-  if (existsSync(`plugin/${name}`)) problems.push(`plugin/${name}: remove it`);
+// The Claude plugin directory refuses hooks and scripts. Claude Code would also
+// install npm packages for every user if it found a lockfile here.
+const allowed =
+  /^plugin\/(LICENSE|README\.md|\.claude-plugin\/(plugin\.json|icon\.png)|skills\/lock-in\/SKILL\.md)$/;
+for (const file of files) {
+  if (file.startsWith("plugin/") && !allowed.test(file)) {
+    problems.push(`${file}: do not ship this file`);
+  }
 }
 if (read("LICENSE") !== read("plugin/LICENSE")) {
   problems.push("plugin/LICENSE: must match LICENSE");

@@ -40,6 +40,8 @@
 
       Show the user the goal, "Done when" and "Not doing" in three lines, then start working in the same turn.
 
+      The file is the memory of the lock. Read it again after the conversation was compacted, and whenever you are not sure what the goal is.
+
       ## The test
 
       Put everything new through one question: **can the goal be reached without this?**

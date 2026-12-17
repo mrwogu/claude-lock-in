@@ -47,23 +47,20 @@ If another command uses the same name, type `/lock-in:lock-in`.
 
 ## What it runs
 
-- **A skill**, `skills/lock-in/SKILL.md`, with the rules. It loads only when you run the command.
-- **A hook**, `hooks/remind.mjs`, a short Node.js script without dependencies. It runs on each of your messages and after `/compact`. If the session has an active lock, it adds the goal, the rule above and the number of parked items to the conversation. Otherwise it prints nothing.
-
-You need Node.js 22 or newer on your `PATH`.
+One skill, `skills/lock-in/SKILL.md`, with the rules. It loads only when you run the command. There are no hooks, no scripts and no dependencies.
 
 ## Privacy
 
 The plugin makes no network calls, has no telemetry and needs no account.
 
-Claude writes one Markdown file per locked session in your project, `.lock-in/<session id>.md`. It holds the goal, the proof, the limits and one line for each parked item. The hook reads only that file. It does not save your messages.
+Claude writes one Markdown file per locked session in your project, `.lock-in/<session id>.md`. It holds the goal, the proof, the limits and one line for each parked item. It does not save your messages.
 
 The files stay on your computer until you delete them, and Git ignores them. As with any file Claude Code works with, text that enters the conversation goes to the model as part of your normal Claude Code use.
 
 ## Troubleshooting
 
 - **Claude asks for permission to write the lock file:** allow edits in `.lock-in/`.
-- **The goal is not repeated:** check that `node --version` works in the shell that starts Claude Code, and that the lock file starts with `# Lock:`.
+- **Claude drifts in a very long session:** run `/lock-in` again with the same goal.
 - **A forked session has no lock:** it has a new id, so run `/lock-in` again there.
 - **Windows** is not tested yet.
 
