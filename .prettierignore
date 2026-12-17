@@ -1,5 +1,6 @@
 package-lock.json
 CHANGELOG.md
+.claude-plugin/plugin.json
 CLAUDE.md
 .release-please-manifest.json
 evals/results/
