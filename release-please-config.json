@@ -5,15 +5,13 @@
     ".": {
       "package-name": "claude-lock-in",
       "include-component-in-tag": false,
-      "bump-minor-pre-major": true,
       "extra-files": [
         {
           "type": "json",
           "path": ".claude-plugin/plugin.json",
           "jsonpath": "$.version"
         }
-      ],
-      "initial-version": "0.1.0"
+      ]
     }
   },
   "changelog-sections": [
