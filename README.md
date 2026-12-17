@@ -100,6 +100,8 @@ Not doing: fixing the word counter, the "Wrods" typo, new libraries.
 
 No network calls and no telemetry.
 
+The skill is written in [PromptScript](https://github.com/mrwogu/promptscript): [`plugin.prs`](.promptscript/plugin.prs) is the source, and CI checks that the installed `SKILL.md` matches it. The same tool writes `CLAUDE.md` and `AGENTS.md` for people who work on this repository.
+
 ## Good to know
 
 - **`/goal` or `/lock-in`?** Built-in [`/goal`](https://code.claude.com/docs/en/goal) keeps Claude working until a condition is met. `lock-in` keeps the work on topic.

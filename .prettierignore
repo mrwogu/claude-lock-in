@@ -2,6 +2,8 @@ package-lock.json
 CHANGELOG.md
 plugin/.claude-plugin/plugin.json
 CLAUDE.md
+AGENTS.md
+plugin/skills/
 .release-please-manifest.json
 evals/results/
 coverage/

@@ -6,7 +6,7 @@
   packageManager: "npm"
 
   architecture: {
-    skill: "plugin/skills/lock-in/SKILL.md holds all rules for the agent"
+    skill: ".promptscript/plugin.prs holds all rules for the agent, prs build plugin writes plugin/skills/lock-in/SKILL.md"
     hook: "plugin/hooks/remind.mjs prints the active lock, registered in plugin/hooks/hooks.json"
     package: "Only plugin/ is installed by users, keep development files out of it"
     state: "The agent writes .lock-in/<session id>.md in the user's project"
@@ -14,10 +14,10 @@
   }
 
   """
-  ## Contract between skill and hook
+    ## Contract between skill and hook
 
-  The hook reads the file format that the skill describes: a first line that
-  starts with `# Lock:` means active, and `## Parked` starts the parked list.
-  Change both files and the tests together.
+    The hook reads the file format that the skill describes: a first line that
+    starts with `# Lock:` means active, and `## Parked` starts the parked list.
+    Change both files and the tests together.
   """
 }

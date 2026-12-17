@@ -1,7 +1,7 @@
 @restrictions {
   - "Never commit credentials or personal data"
   - "Never add telemetry or network access"
-  - "Never edit CLAUDE.md by hand, edit .promptscript and run prs compile"
+  - "Never edit CLAUDE.md, AGENTS.md or SKILL.md by hand, edit .promptscript and run npm run prompts"
   - "Never use GitHub Actions without a commit SHA pin"
   - "Never publish, push, release or change repository settings without explicit authorization"
 }

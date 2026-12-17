@@ -31,11 +31,16 @@ jobs:
         with:
           node-version: 24
 
-      - name: Validate PromptScript
-        run: npm exec --yes --package "@promptscript/cli@${PROMPTSCRIPT_VERSION}" -- prs validate --strict
+      - name: Install PromptScript
+        run: npm install --global --ignore-scripts "@promptscript/cli@${PROMPTSCRIPT_VERSION}"
 
-      - name: Compile PromptScript
-        run: npm exec --yes --package "@promptscript/cli@${PROMPTSCRIPT_VERSION}" -- prs compile
+      - name: Validate sources
+        run: |
+          prs fmt --check
+          prs validate --strict
+          prs validate --strict .promptscript/plugin.prs
 
       - name: Check generated files
-        run: git diff --exit-code
+        run: |
+          prs compile --check
+          prs build plugin --resources skills --check

@@ -1,8 +1,9 @@
 ---
-name: lock-in
-description: Lock this session onto one goal. Blockers get fixed, detours get parked, and the work ends with proof.
-argument-hint: "<goal> | done | off"
+# promptscript-generated: static | source: .promptscript/plugin.prs | target: claude
+name: "lock-in"
+description: "Lock this session onto one goal. Blockers get fixed, detours get parked, and the work ends with proof."
 disable-model-invocation: true
+argument-hint: "<goal> | done | off"
 ---
 
 # Lock in

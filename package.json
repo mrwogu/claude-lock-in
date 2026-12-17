@@ -14,6 +14,7 @@
     "lint": "eslint .",
     "test": "node --test",
     "test:coverage": "node --test --experimental-test-coverage --test-coverage-include=plugin/hooks/** --test-coverage-lines=90 --test-coverage-branches=80",
+    "prompts": "prs compile && prs build plugin --resources skills",
     "check": "node scripts/check.mjs",
     "validate": "npm run format:check && npm run lint && npm run test:coverage && npm run check"
   },
