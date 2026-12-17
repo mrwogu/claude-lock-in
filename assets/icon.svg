@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="lock-in: a closed padlock with a check mark">
+<rect width="512" height="512" fill="#11151f"/>
+<path d="M172 246 V176 a84 84 0 0 1 168 0 V246" fill="none" stroke="#eef1f7" stroke-width="40"/>
+<rect x="104" y="226" width="304" height="212" rx="44" fill="#ffc83d"/>
+<path d="M190 334 l46 46 l88 -96" fill="none" stroke="#11151f" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,5 +1,6 @@
 {
   "name": "lock-in",
+  "displayName": "Lock-in",
   "version": "1.0.0",
   "description": "Keeps Claude Code and you on one goal: blockers get fixed, detours get parked, and the work ends with proof.",
   "author": {
@@ -8,11 +9,15 @@
   },
   "homepage": "https://github.com/mrwogu/claude-lock-in",
   "repository": "https://github.com/mrwogu/claude-lock-in",
+  "documentationUrl": "https://github.com/mrwogu/claude-lock-in#readme",
+  "supportUrl": "https://github.com/mrwogu/claude-lock-in/issues",
+  "privacyPolicyUrl": "https://github.com/mrwogu/claude-lock-in/blob/main/plugin/README.md#privacy",
   "license": "MIT",
   "keywords": [
     "focus",
     "scope",
     "productivity",
     "skill"
-  ]
+  ],
+  "icon": "./icon.png"
 }
