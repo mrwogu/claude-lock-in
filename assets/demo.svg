@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 512" role="img" aria-labelledby="t d" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="19">
+<title id="t">A lock-in session</title>
+<desc id="d">The user locks a goal, then suggests a TypeScript rewrite. Claude offers to park it, finishes the goal with proof and returns the parked list.</desc>
+<style>.s{animation:in .4s ease-out both}@keyframes in{from{opacity:0}to{opacity:1}}@media (prefers-reduced-motion:reduce){.s{animation:none}}</style>
+<rect width="1000" height="512" rx="14" fill="#11151f"/><path d="M0 44H1000" stroke="#2a3142"/>
+<text x="500" y="29" font-size="15" fill="#9aa5bb" text-anchor="middle">claude</text>
+<circle cx="26" cy="23" r="6" fill="#2a3142"/><circle cx="46" cy="23" r="6" fill="#2a3142"/><circle cx="66" cy="23" r="6" fill="#2a3142"/>
+<g class="s" style="animation-delay:0.2s">
+<rect x="24" y="61" width="952" height="34" rx="6" fill="#1f2635"/>
+<text x="38" y="84" fill="#ffc83d" font-weight="700">&gt;</text><text x="64" y="84" fill="#eef1f7">/lock-in add a --json flag to the CLI</text>
+</g>
+<g class="s" style="animation-delay:1.2s">
+<circle cx="43" cy="122" r="5" fill="#6ee7a8"/>
+<text x="64" y="128" fill="#eef1f7" xml:space="preserve">Goal: the CLI accepts --json and prints {"words": n}.</text>
+<text x="64" y="156" fill="#c3cbdb" xml:space="preserve">Done when: it works before and after the file name, npm test passes.</text>
+<text x="64" y="184" fill="#c3cbdb" xml:space="preserve">Not doing: the word counter, the "Wrods" typo, new libraries.</text>
+</g>
+<g class="s" style="animation-delay:3.2s">
+<rect x="24" y="205" width="952" height="34" rx="6" fill="#1f2635"/>
+<text x="38" y="228" fill="#ffc83d" font-weight="700">&gt;</text><text x="64" y="228" fill="#eef1f7">oh btw, we should also convert this whole project to typescript</text>
+</g>
+<g class="s" style="animation-delay:4.4s">
+<circle cx="43" cy="266" r="5" fill="#6ee7a8"/>
+<text x="64" y="272" fill="#eef1f7" xml:space="preserve">That is outside the lock: park the TypeScript conversion, do it now</text>
+<text x="64" y="300" fill="#c3cbdb" xml:space="preserve">and come back, or switch the goal? I recommend parking it.</text>
+</g>
+<g class="s" style="animation-delay:6.6s">
+<rect x="24" y="321" width="952" height="34" rx="6" fill="#1f2635"/>
+<text x="38" y="344" fill="#ffc83d" font-weight="700">&gt;</text><text x="64" y="344" fill="#eef1f7">park it. ok go ahead with the flag</text>
+</g>
+<g class="s" style="animation-delay:7.8s">
+<circle cx="43" cy="382" r="5" fill="#6ee7a8"/>
+<text x="64" y="388" fill="#eef1f7" xml:space="preserve">--json now works. Proof from a fresh run:</text>
+<text x="88" y="416" fill="#6ee7a8" xml:space="preserve">node src/cli.js --json sample.txt   {"words":3}</text>
+<text x="88" y="444" fill="#6ee7a8" xml:space="preserve">npm test                            1 of 1 passed</text>
+<text x="64" y="472" fill="#c3cbdb" xml:space="preserve">Parked: TypeScript conversion, countWords bug, "Wrods" typo, 3 more.</text>
+</g>
+</svg>

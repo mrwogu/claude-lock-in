@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">lock-in: one goal, start to proof</title>
+<desc id="d">A straight line runs from your goal to done. A blocker sits on the line and gets fixed. Three detours branch off and are parked.</desc>
+<rect width="1200" height="430" rx="18" fill="#11151f"/>
+<text x="60" y="112" font-size="80" font-weight="800" letter-spacing="-3" fill="#eef1f7">lock-in</text>
+<text x="63" y="160" font-size="26" fill="#9aa5bb">One goal for Claude Code, and for you. Detours get parked.</text>
+<path d="M200 282 C250 282 240 372 290 372" fill="none" stroke="#9aa5bb" stroke-width="3" stroke-dasharray="7 7"/>
+<rect x="294" y="355" width="34" height="34" rx="8" fill="#9aa5bb"/><text x="311" y="380" font-size="22" font-weight="700" fill="#11151f" text-anchor="middle">P</text>
+<text x="338" y="379" font-size="20" fill="#9aa5bb">fix that typo</text><path d="M490 282 C540 282 530 372 580 372" fill="none" stroke="#9aa5bb" stroke-width="3" stroke-dasharray="7 7"/>
+<rect x="584" y="355" width="34" height="34" rx="8" fill="#9aa5bb"/><text x="601" y="380" font-size="22" font-weight="700" fill="#11151f" text-anchor="middle">P</text>
+<text x="628" y="379" font-size="20" fill="#9aa5bb">rewrite in Rust</text><path d="M800 282 C850 282 840 372 890 372" fill="none" stroke="#9aa5bb" stroke-width="3" stroke-dasharray="7 7"/>
+<rect x="894" y="355" width="34" height="34" rx="8" fill="#9aa5bb"/><text x="911" y="380" font-size="22" font-weight="700" fill="#11151f" text-anchor="middle">P</text>
+<text x="938" y="379" font-size="20" fill="#9aa5bb">add ESLint</text>
+<path d="M80 282 H1092" stroke="#ffc83d" stroke-width="10" stroke-linecap="round"/>
+<circle cx="80" cy="282" r="15" fill="#ffc83d"/><text x="60" y="238" font-size="20" font-weight="600" fill="#eef1f7">your goal</text>
+<rect x="687" y="264" width="36" height="36" rx="6" transform="rotate(45 705 282)" fill="#11151f" stroke="#ffc83d" stroke-width="6"/>
+<text x="705" y="238" font-size="20" fill="#eef1f7" text-anchor="middle">blocker: smallest fix, then back</text>
+<circle cx="1110" cy="282" r="28" fill="#6ee7a8"/><path d="M1097 283 l9 10 l17 -20" fill="none" stroke="#11151f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1140" y="238" font-size="20" font-weight="600" fill="#eef1f7" text-anchor="end">done, with proof</text>
+</svg>
