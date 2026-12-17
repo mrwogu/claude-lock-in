@@ -79,10 +79,10 @@ It is a small sample on one project, so take it as a hint and not as a benchmark
 
 ## What is inside
 
-Two small files do the work, and you can read both in a few minutes:
+Only the [`plugin`](plugin) folder is installed. Two small files in it do the work, and you can read both in a few minutes:
 
-- [`SKILL.md`](skills/lock-in/SKILL.md) holds the rules. It loads only when you run the command.
-- [`remind.mjs`](hooks/remind.mjs) repeats the goal. It gives only the number of parked items, so they do not tempt Claude again.
+- [`SKILL.md`](plugin/skills/lock-in/SKILL.md) holds the rules. It loads only when you run the command.
+- [`remind.mjs`](plugin/hooks/remind.mjs) repeats the goal. It gives only the number of parked items, so they do not tempt Claude again.
 
 The lock itself is a Markdown file in your project, `.lock-in/<session id>.md`. Git ignores it. You can read it, edit it or delete it:
 

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1280" height="640" fill="#11151f"/>
+<g transform="translate(62 66) scale(.36)">
+<path d="M172 246 V176 a84 84 0 0 1 168 0 V246" fill="none" stroke="#eef1f7" stroke-width="40"/>
+<rect x="104" y="226" width="304" height="212" rx="44" fill="#ffc83d"/>
+<path d="M190 334 l46 46 l88 -96" fill="none" stroke="#11151f" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="238" y="214" font-size="124" font-weight="700" letter-spacing="-4" fill="#eef1f7">lock-in</text>
+<text x="98" y="310" font-size="42" fill="#c3cbdb">Keep Claude Code, and yourself, on one goal.</text>
+<g fill="none" stroke="#9aa5bb" stroke-width="5" stroke-dasharray="11 10">
+<path d="M290 438 C350 438 330 536 390 536"/><path d="M690 438 C750 438 730 536 790 536"/>
+</g>
+<g fill="#9aa5bb"><rect x="396" y="512" width="48" height="48" rx="11"/><rect x="796" y="512" width="48" height="48" rx="11"/></g>
+<g font-size="32" font-weight="700" fill="#11151f" text-anchor="middle"><text x="420" y="547">P</text><text x="820" y="547">P</text></g>
+<g font-size="32" fill="#c3cbdb"><text x="460" y="547">rewrite in Rust</text><text x="860" y="547">fix that typo</text></g>
+<path d="M112 438 H1120" stroke="#ffc83d" stroke-width="14" stroke-linecap="round"/>
+<circle cx="112" cy="438" r="22" fill="#ffc83d"/>
+<circle cx="1140" cy="438" r="42" fill="#6ee7a8"/>
+<path d="M1120 440 l14 15 l26 -31" fill="none" stroke="#11151f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "lock-in",
-      "source": "./",
+      "source": "./plugin",
       "description": "Keeps Claude Code and you on one goal: blockers get fixed, detours get parked, and the work ends with proof."
     }
   ]

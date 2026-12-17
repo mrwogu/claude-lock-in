@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-<!-- PromptScript 2026-12-17T10:54:19.751Z | source: .promptscript/project.prs | target: claude - do not edit -->
+<!-- PromptScript 2026-12-17T14:00:37.328Z | source: .promptscript/project.prs | target: claude - do not edit -->
 
 ## Project
 
@@ -13,7 +13,7 @@ Node.js 22 or newer
 
 ## Architecture
 
-skill: skills/lock-in/SKILL.md holds all rules for the agent, hook: hooks/remind.mjs prints the active lock, registered in hooks/hooks.json, state: The agent writes .lock-in/<session id>.md in the user's project, checks: tests/ covers the hook, scripts/check.mjs covers repository rules
+skill: plugin/skills/lock-in/SKILL.md holds all rules for the agent, hook: plugin/hooks/remind.mjs prints the active lock, registered in plugin/hooks/hooks.json, package: Only plugin/ is installed by users, keep development files out of it, state: The agent writes .lock-in/<session id>.md in the user's project, checks: tests/ covers the hook, scripts/check.mjs covers repository rules
 
 ## Context
 

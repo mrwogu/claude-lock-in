@@ -6,8 +6,9 @@
   packageManager: "npm"
 
   architecture: {
-    skill: "skills/lock-in/SKILL.md holds all rules for the agent"
-    hook: "hooks/remind.mjs prints the active lock, registered in hooks/hooks.json"
+    skill: "plugin/skills/lock-in/SKILL.md holds all rules for the agent"
+    hook: "plugin/hooks/remind.mjs prints the active lock, registered in plugin/hooks/hooks.json"
+    package: "Only plugin/ is installed by users, keep development files out of it"
     state: "The agent writes .lock-in/<session id>.md in the user's project"
     checks: "tests/ covers the hook, scripts/check.mjs covers repository rules"
   }

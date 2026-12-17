@@ -8,7 +8,7 @@ Thanks for helping with lock-in. You need Node.js 24 (see `.nvmrc`), npm and Cla
 git clone https://github.com/mrwogu/claude-lock-in.git
 cd claude-lock-in
 npm ci
-claude --plugin-dir .
+claude --plugin-dir ./plugin
 ```
 
 ## Make a change
@@ -20,10 +20,17 @@ claude --plugin-dir .
 
 ```bash
 npm run validate
-claude plugin validate .
+claude plugin validate ./plugin --strict
 ```
 
-The second command warns that `CLAUDE.md` is not shipped with the plugin. That is expected: the file is for work on this repository.
+Users get only the `plugin/` folder. Keep development files such as `package.json` out of it: Claude Code would install those packages for every user.
+
+The PNG images come from the SVG files in `assets/`. After a change, render them again:
+
+```bash
+rsvg-convert -w 1024 -h 1024 assets/icon.svg -o plugin/icon.png
+rsvg-convert -w 1280 -h 640 assets/social-preview.svg -o assets/social-preview.png
+```
 
 `npm run validate` checks formatting, lint, tests with coverage, pinned actions, leftover placeholders and matching versions. There is no build step and no type checker.
 

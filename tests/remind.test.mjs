@@ -6,7 +6,9 @@ import { join } from "node:path";
 import { after, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
-const hook = fileURLToPath(new URL("../hooks/remind.mjs", import.meta.url));
+const hook = fileURLToPath(
+  new URL("../plugin/hooks/remind.mjs", import.meta.url),
+);
 const root = mkdtempSync(join(tmpdir(), "lock-in-"));
 mkdirSync(join(root, ".lock-in"));
 after(() => rmSync(root, { recursive: true, force: true }));
