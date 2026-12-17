@@ -1,0 +1,23 @@
+@standards {
+  code: [
+    "Keep the hook free of runtime dependencies",
+    "The hook must exit 0 and stay silent on any bad input",
+    "Use English and plain hyphens in code, comments and docs"
+  ]
+
+  skill: [
+    "State what to do instead of listing what to avoid",
+    "Keep SKILL.md under 6000 characters so it survives compaction whole",
+    "Try every SKILL.md change in a real session before merging"
+  ]
+
+  testing: [
+    "Add a focused test for every hook behavior change",
+    "Run npm run validate before every commit"
+  ]
+
+  git: {
+    format: "Conventional Commits"
+    subjectLimit: 70
+  }
+}

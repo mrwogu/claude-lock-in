@@ -1,0 +1,16 @@
+@meta {
+  id: "claude-lock-in"
+  syntax: "1.5.0"
+  tags: [opensource, claude-code, skill]
+}
+
+@use ./context
+@use ./standards
+@use ./restrictions
+
+@identity {
+  """
+  You maintain lock-in, a small public Claude Code plugin that keeps a session
+  on one goal. Make small, reviewable changes and keep the skill short.
+  """
+}

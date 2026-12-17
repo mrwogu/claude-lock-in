@@ -1,0 +1,14 @@
+{
+  "name": "lock-in",
+  "description": "Focus skill for Claude Code",
+  "owner": {
+    "name": "mrwogu"
+  },
+  "plugins": [
+    {
+      "name": "lock-in",
+      "source": "./",
+      "description": "Keeps Claude Code and you on one goal: blockers get fixed, detours get parked, and the work ends with proof."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+name: Bug report
+description: Report a reproducible project defect.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include passwords, tokens, cookies, private URLs, personal data,
+        private dashboards, or unrelated diagnostic exports.
+  - type: input
+    id: version
+    attributes:
+      label: Project version
+      description: Release tag, package version, or commit SHA.
+      placeholder: v1.2.3
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Claude Code version (claude --version), and Node.js version.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Minimal redacted configuration and exact steps.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Redact credentials, URLs, identifiers, and private data.
+      render: shell

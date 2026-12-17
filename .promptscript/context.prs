@@ -1,0 +1,22 @@
+@context {
+  project: "claude-lock-in"
+  purpose: "Keep Claude Code and its user on one goal"
+  language: "JavaScript (ESM) and Markdown"
+  runtime: "Node.js 22 or newer"
+  packageManager: "npm"
+
+  architecture: {
+    skill: "skills/lock-in/SKILL.md holds all rules for the agent"
+    hook: "hooks/remind.mjs prints the active lock, registered in hooks/hooks.json"
+    state: "The agent writes .lock-in/<session id>.md in the user's project"
+    checks: "tests/ covers the hook, scripts/check.mjs covers repository rules"
+  }
+
+  """
+  ## Contract between skill and hook
+
+  The hook reads the file format that the skill describes: a first line that
+  starts with `# Lock:` means active, and `## Parked` starts the parked list.
+  Change both files and the tests together.
+  """
+}

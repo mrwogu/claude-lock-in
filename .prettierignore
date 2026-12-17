@@ -1,0 +1,6 @@
+package-lock.json
+CHANGELOG.md
+CLAUDE.md
+.release-please-manifest.json
+evals/results/
+coverage/

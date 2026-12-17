@@ -1,0 +1,13 @@
+id: claude-lock-in
+syntax: 1.5.0
+input:
+  entry: .promptscript/project.prs
+includePromptScriptSkill: false
+targets:
+  - claude
+validation:
+  rules:
+    empty-block: warning
+formatting:
+  tabWidth: 2
+  proseWrap: preserve
