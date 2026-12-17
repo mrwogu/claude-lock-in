@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/mrwogu/claude-lock-in/compare/v1.0.0...v1.0.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* **plugin:** ship only the plugin folder to users ([#5](https://github.com/mrwogu/claude-lock-in/issues/5)) ([dd1bc4d](https://github.com/mrwogu/claude-lock-in/commit/dd1bc4d509c29dfc939be940a299470fb67ad24c))
+
 ## 1.0.0 (2026-12-17)
 
 

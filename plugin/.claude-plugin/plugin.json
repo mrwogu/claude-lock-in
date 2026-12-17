@@ -1,7 +1,7 @@
 {
   "name": "lock-in",
   "displayName": "Lock-in",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Keeps Claude Code and you on one goal: blockers get fixed, detours get parked, and the work ends with proof.",
   "author": {
     "name": "mrwogu",
