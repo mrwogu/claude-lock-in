@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/mrwogu/claude-lock-in/compare/v1.0.1...v1.1.0) (2026-12-17)
+
+
+### Features
+
+* **plugin:** work without a hook and without Node.js ([#8](https://github.com/mrwogu/claude-lock-in/issues/8)) ([4266b1a](https://github.com/mrwogu/claude-lock-in/commit/4266b1a48874093826a412c344227bee4188a406))
+
 ## [1.0.1](https://github.com/mrwogu/claude-lock-in/compare/v1.0.0...v1.0.1) (2026-12-17)
 
 
