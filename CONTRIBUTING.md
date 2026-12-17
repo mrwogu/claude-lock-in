@@ -15,7 +15,7 @@ claude --plugin-dir ./plugin
 
 1. Create a branch from `main` and keep the change focused.
 2. Add or update tests in `tests/` when the hook changes.
-3. When `SKILL.md` changes, try it in a real session: one normal goal, one detour from you, `/compact`, and `/lock-in done`. Put the result in the pull request.
+3. When the skill changes, edit `.promptscript/plugin.prs`, run `npm run prompts` and try it in a real session: one normal goal, one detour from you, `/compact`, and `/lock-in done`. Put the result in the pull request.
 4. Run the checks:
 
 ```bash
@@ -42,7 +42,21 @@ Use Conventional Commits with a subject up to 70 characters, for example `fix(ho
 
 ## Generated files
 
-`CLAUDE.md` comes from `.promptscript/`. Edit the source, then run `prs validate --strict` and `prs compile`.
+[PromptScript](https://github.com/mrwogu/promptscript) writes the prompts in this repository. Edit the source in `.promptscript/`, never the output:
+
+| Source                              | Output                           |
+| ----------------------------------- | -------------------------------- |
+| `plugin.prs`                        | `plugin/skills/lock-in/SKILL.md` |
+| `project.prs` and the files it uses | `CLAUDE.md` and `AGENTS.md`      |
+
+Install the version from `.github/workflows/promptscript.yml`, then compile:
+
+```bash
+npm install --global "@promptscript/cli@<version>"
+npm run prompts
+```
+
+CI fails when the output does not match the source. The hook and `plugin.json` are written by hand, because PromptScript has no event for user messages and no Claude Code plugin manifest.
 
 ## Releases
 

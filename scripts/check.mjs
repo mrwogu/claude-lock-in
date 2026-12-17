@@ -41,7 +41,7 @@ if (new Set(versions).size !== 1) {
 
 // Claude Code keeps only the start of a skill after compaction, so stay short.
 const skill = read("plugin/skills/lock-in/SKILL.md");
-if (!skill.startsWith("---\nname: lock-in\n")) {
+if (!/^---\n(#.*\n)?name: "lock-in"\n/.test(skill)) {
   problems.push("SKILL.md: name must be lock-in");
 }
 if (skill.length > 6000) problems.push("SKILL.md: longer than 6000 characters");

@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-<!-- PromptScript 2026-12-17T14:00:37.328Z | source: .promptscript/project.prs | target: claude - do not edit -->
+<!-- PromptScript static | source: .promptscript/project.prs | target: claude - do not edit -->
 
 ## Project
 
@@ -13,7 +13,7 @@ Node.js 22 or newer
 
 ## Architecture
 
-skill: plugin/skills/lock-in/SKILL.md holds all rules for the agent, hook: plugin/hooks/remind.mjs prints the active lock, registered in plugin/hooks/hooks.json, package: Only plugin/ is installed by users, keep development files out of it, state: The agent writes .lock-in/<session id>.md in the user's project, checks: tests/ covers the hook, scripts/check.mjs covers repository rules
+skill: .promptscript/plugin.prs holds all rules for the agent, prs build plugin writes plugin/skills/lock-in/SKILL.md, hook: plugin/hooks/remind.mjs prints the active lock, registered in plugin/hooks/hooks.json, package: Only plugin/ is installed by users, keep development files out of it, state: The agent writes .lock-in/<session id>.md in the user's project, checks: tests/ covers the hook, scripts/check.mjs covers repository rules
 
 ## Context
 
@@ -48,6 +48,6 @@ Change both files and the tests together.
 
 - Don't commit credentials or personal data
 - Don't add telemetry or network access
-- Don't edit CLAUDE.md by hand, edit .promptscript and run prs compile
+- Don't edit CLAUDE.md, AGENTS.md or SKILL.md by hand, edit .promptscript and run npm run prompts
 - Don't use GitHub Actions without a commit SHA pin
 - Don't publish, push, release or change repository settings without explicit authorization

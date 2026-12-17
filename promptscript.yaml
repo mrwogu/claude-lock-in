@@ -3,8 +3,22 @@ syntax: 1.5.0
 input:
   entry: .promptscript/project.prs
 includePromptScriptSkill: false
+output:
+  markers: static
+# Rules for people and agents who work on this repository.
 targets:
   - claude
+  - codex
+builds:
+  # The skill that users install.
+  plugin:
+    entry: .promptscript/plugin.prs
+    output: plugin
+    targets:
+      - claude:
+          version: full
+          skillBaseDir: skills
+          includeSkills: [lock-in]
 validation:
   rules:
     empty-block: warning
