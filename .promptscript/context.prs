@@ -1,23 +1,14 @@
 @context {
   project: "claude-lock-in"
   purpose: "Keep Claude Code and its user on one goal"
-  language: "JavaScript (ESM) and Markdown"
-  runtime: "Node.js 22 or newer"
+  language: "PromptScript and Markdown"
+  runtime: "Node.js 24 for the repository checks, none for users"
   packageManager: "npm"
 
   architecture: {
     skill: ".promptscript/plugin.prs holds all rules for the agent, prs build plugin writes plugin/skills/lock-in/SKILL.md"
-    hook: "plugin/hooks/remind.mjs prints the active lock, registered in plugin/hooks/hooks.json"
-    package: "Only plugin/ is installed by users, keep development files out of it"
+    package: "Only plugin/ is installed by users. The Claude plugin directory refuses hooks and scripts there"
     state: "The agent writes .lock-in/<session id>.md in the user's project"
-    checks: "tests/ covers the hook, scripts/check.mjs covers repository rules"
+    checks: "scripts/check.mjs covers repository rules"
   }
-
-  """
-    ## Contract between skill and hook
-
-    The hook reads the file format that the skill describes: a first line that
-    starts with `# Lock:` means active, and `## Parked` starts the parked list.
-    Change both files and the tests together.
-  """
 }

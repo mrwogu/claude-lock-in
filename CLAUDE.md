@@ -9,34 +9,26 @@ on one goal. Make small, reviewable changes and keep the skill short.
 
 ## Tech Stack
 
-Node.js 22 or newer
+Node.js 24 for the repository checks, none for users
 
 ## Architecture
 
-skill: .promptscript/plugin.prs holds all rules for the agent, prs build plugin writes plugin/skills/lock-in/SKILL.md, hook: plugin/hooks/remind.mjs prints the active lock, registered in plugin/hooks/hooks.json, package: Only plugin/ is installed by users, keep development files out of it, state: The agent writes .lock-in/<session id>.md in the user's project, checks: tests/ covers the hook, scripts/check.mjs covers repository rules
+skill: .promptscript/plugin.prs holds all rules for the agent, prs build plugin writes plugin/skills/lock-in/SKILL.md, package: Only plugin/ is installed by users. The Claude plugin directory refuses hooks and scripts there, state: The agent writes .lock-in/<session id>.md in the user's project, checks: scripts/check.mjs covers repository rules
 
 ## Context
 
-### Contract between skill and hook
-
-The hook reads the file format that the skill describes: a first line that
-starts with `# Lock:` means active, and `## Parked` starts the parked list.
-Change both files and the tests together.
-
 - Project: claude-lock-in
 - Purpose: Keep Claude Code and its user on one goal
-- Language: JavaScript (ESM) and Markdown
+- Language: PromptScript and Markdown
 - Package Manager: npm
 
 ## Code Style
 
-- Keep the hook free of runtime dependencies
-- The hook must exit 0 and stay silent on any bad input
+- Keep the plugin to prompts and metadata, without hooks, scripts or dependencies
 - Use English and plain hyphens in code, comments and docs
 - State what to do instead of listing what to avoid
 - Keep SKILL.md under 6000 characters so it survives compaction whole
 - Try every SKILL.md change in a real session before merging
-- Add a focused test for every hook behavior change
 - Run npm run validate before every commit
 
 ## Git Commits

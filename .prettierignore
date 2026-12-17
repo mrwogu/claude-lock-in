@@ -6,4 +6,3 @@ AGENTS.md
 plugin/skills/
 .release-please-manifest.json
 evals/results/
-coverage/

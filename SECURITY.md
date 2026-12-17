@@ -32,6 +32,6 @@ This is a small project maintained in spare time. Reports are handled as soon as
 
 ## Scope
 
-The plugin runs one local script on your messages. It reads one lock file from your project and adds its goal section to the conversation. It makes no network calls.
+The plugin is a set of instructions for Claude. It ships no hooks, scripts or network access. Claude writes a lock file to `.lock-in/` in your project and reads it back.
 
-Anyone who can write to `.lock-in/` in your project can change that text, so treat the folder like any other project instructions. Report anything that makes the hook read a file outside `.lock-in/`, run a command or send data.
+Anyone who can write to `.lock-in/` in your project can change that text, so treat the folder like any other project instructions. Report anything that makes the skill touch files outside `.lock-in/` without the goal asking for it, run an unexpected command or send data.
