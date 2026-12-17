@@ -1,6 +1,6 @@
 {
   "name": "lock-in",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Keeps Claude Code and you on one goal: blockers get fixed, detours get parked, and the work ends with proof.",
   "author": {
     "name": "mrwogu",
@@ -9,5 +9,10 @@
   "homepage": "https://github.com/mrwogu/claude-lock-in",
   "repository": "https://github.com/mrwogu/claude-lock-in",
   "license": "MIT",
-  "keywords": ["focus", "scope", "productivity", "skill"]
+  "keywords": [
+    "focus",
+    "scope",
+    "productivity",
+    "skill"
+  ]
 }
